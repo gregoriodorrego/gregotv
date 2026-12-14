@@ -59,10 +59,8 @@ https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist.m
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 group-title="👶 Infantil",ESPAÑA - Clan Internacional
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
-#EXTINF:-1 group-title="👶 Infantil",ESPAÑA - Bluey - Español Canal Oficial
-https://www.youtube-nocookie.com/embed/4bbPfVFaSx8
-#EXTINF:-1 group-title="👶 Infantil",ESPAÑA - Mr. Bean Anime Spain
-https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 group-title="👶 Infantil",Bluey - Español Canal Oficial
+https://www.youtube.com/live/a0I5Ug69HIE?si=1Eo_dosf9frsMUqn
 #EXTINF:-1 group-title="🎵 Videoclips",ESPAÑA - Vevo Pop Spain
 https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="🎵 Videoclips",ESPAÑA - Music TV Granada
@@ -85,22 +83,16 @@ https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - 3Cat Plats bruts
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
-#EXTINF:-1 group-title="Sin categoría",ESPAÑA - El Futuro En tu Mano
-https://www.youtube-nocookie.com/embed/Dr_QUl3MVMc
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Taroteame
 https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - EWTN Espana
 https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - RTV Vida
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
-#EXTINF:-1 group-title="Sin categoría",ESPAÑA - Solidaria TV
-https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - El Toro TV
 https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Activa TV
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
-#EXTINF:-1 group-title="Sin categoría",ESPAÑA - Tito TV
-https://cloud.tvomix.com/TITOTV/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - LiraTV
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Univers TV
@@ -155,8 +147,6 @@ https://cdn1.etbon.eus/etb1on/index.m3u8
 https://cdn1.etbon.eus/etb2on/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - ETB Events 1
 https://cdn1.etbon.eus/oc1/index.m3u8
-#EXTINF:-1 group-title="Sin categoría",ESPAÑA - Fuerteventura TV
-https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Goiena Eus
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Hamaika Telebista
@@ -165,8 +155,6 @@ https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
 https://interalmeria.tv/directo/live.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - La 8 Mediterraneo
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
-#EXTINF:-1 group-title="Sin categoría",ESPAÑA - Lancelot TV
-https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - M95 Television Marbella
 https://limited2.todostreaming.es/live/m95-livestream.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Mijas 3.40TV
@@ -181,8 +169,6 @@ https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - Tele Safor
 https://video.telesafor.com/hls/video.m3u8
-#EXTINF:-1 group-title="Sin categoría",ESPAÑA - Teleganes
-https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - TV Sabadell-Valles
 https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - TVReus
@@ -194,17 +180,15 @@ https://ventdelnord.tv:8080/hls/directe.m3u8
 #EXTINF:-1 group-title="Sin categoría",ESPAÑA - VOTV
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - Telefe Rosario
-https://www.youtube.com/watch?v=hup0sP670tg
+https://www.youtube.com/live/hup0sP670tg?si=x4zWP3umS6C0OcUB
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - America TV
 https://www.youtube-nocookie.com/embed/zcWXboTnous
-#EXTINF:-1 group-title="📰 Noticias",ARGENTINA - Televisión Pública
-https://www.youtube-nocookie.com/embed/iyG7hGUYGRs
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - NET TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - TN Todo Noticias
 https://www.youtube-nocookie.com/embed/cb12KmMMDJA
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - C5N
-https://www.youtube-nocookie.com/embed/j6oh4Kqz3UM
+https://www.youtube.com/live/rZtTUCxpPuI?si=07yuCmXXAA3XUs3H
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - A24
 https://www.youtube-nocookie.com/embed/ArKbAx1K-2U
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - La Nacion +
@@ -218,7 +202,7 @@ https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - Mercurio Noticias
 https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
 #EXTINF:-1 group-title="📰 Noticias",ARGENTINA - Telediario Digital
-https://www.youtube-nocookie.com/embed/-PtFYqa7_Kg
+https://www.youtube.com/live/lVi9NZQ1EPU?si=ZogUnl22O5fXgODs
 #EXTINF:-1 group-title="⚽ Deportes",ARGENTINA - TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 group-title="⚽ Deportes",ARGENTINA - Canal Showsport
@@ -234,7 +218,7 @@ https://www.youtube-nocookie.com/embed/vGNglKWqwcQ
 #EXTINF:-1 group-title="🎵 Videoclips",ARGENTINA - Cumbia Mix
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 group-title="📻 Radio con Video",ARGENTINA - Radio Mitre
-https://www.youtube-nocookie.com/embed/gLRijRdfkjU
+https://www.youtube.com/live/4kHIIA_Dp3Y?si=9W7yv3NvY7rmlLil
 #EXTINF:-1 group-title="📻 Radio con Video",ARGENTINA - La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 group-title="📻 Radio con Video",ARGENTINA - Pop Radio 101.5
@@ -252,7 +236,7 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Xtrema Accion
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Caras TV
-https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
+https://rudo.video/live/carastv
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - El Gourmet South
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Garage TV Latin America
@@ -273,8 +257,6 @@ https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Bayres TV
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Bragado TV
-https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - BVC
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Cable Imagen Armstrong
@@ -285,24 +267,16 @@ https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 2 Misiones
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 2 NexTV Rafaela
-https://edge.enhdtv.com/nexthd/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 21 TV
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 3 La Pampa
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 3 Las Heras
-https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 3 Pinamar
-https://intelincloud01.com.ar/hls/cn3/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 4 Jujuy
 https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 4 Posadas
 https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 5 Santa Fe
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 5 TV Chepes
-https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 7 Jujuy
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 7 Neuquen
@@ -311,18 +285,14 @@ https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 79 La Costa
 https://streamconex.com:19360/lacosta/lacosta.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 8 San Juan
-https://live20.bozztv.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 9 Link
 https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal 13 San Juan
-https://www.youtube-nocookie.com/embed/uqUSmqJg0ds
+https://www.youtube.com/live/OJ32oiJ3RQ4?si=zCW0ZDrGhQLvjbJT
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal de la Ciudad
 https://www.youtube-nocookie.com/embed/AMiVAF_tuJ4
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal Provincial
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal Pulpo TV
-https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal Universidad
@@ -339,8 +309,6 @@ https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
 https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Cosmos Tv
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Diputados TV
-https://www.youtube-nocookie.com/embed/_SH6DL3AGig
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - El Doce
 https://www.youtube-nocookie.com/embed/nndzeKDSjuc
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Itel TV Canal 2
@@ -361,14 +329,8 @@ https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - RTN
 https://media.neuquen.gov.ar/rtn/television/media.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Senal U
-https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Senillosa TV
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Sicardi TV
-https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - Somos Entre Rios
-https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Telesol
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - TV Canal 72
@@ -381,5 +343,3 @@ https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 group-title="Sin categoría",ARGENTINA - Canal Orbe 21
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
-#EXTINF:-1 group-title="Sin categoría",ARGENTINA - TV Universidad
-https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8
